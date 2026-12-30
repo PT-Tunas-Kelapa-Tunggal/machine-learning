@@ -37,7 +37,7 @@ def resolve_model_path() -> Path:
             )
         return p
     # 3. Development repository locations
-    repo_path = REPO / "segmentation" / "iteration2" / CONCRETE_MODEL_NAME
+    repo_path = REPO / "Notebook" / CONCRETE_MODEL_NAME
     if repo_path.exists():
         return repo_path
     repo_v2_path = REPO / "integration" / "v2" / "fertlizer_calculations" / CONCRETE_MODEL_NAME
@@ -53,7 +53,7 @@ def get_default_model_path() -> Path:
     try:
         return resolve_model_path()
     except FileNotFoundError:
-        return REPO / "segmentation" / "iteration2" / CONCRETE_MODEL_NAME
+        return REPO / "Notebook" / CONCRETE_MODEL_NAME
 
 
 DEFAULT_MODEL_PATH = get_default_model_path()

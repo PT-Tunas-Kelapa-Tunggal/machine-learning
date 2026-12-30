@@ -10,11 +10,12 @@ import sys
 import unittest
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "s2-feasibility"))
+ROOT = Path(__file__).resolve().parents[3]
+HERE = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(HERE))
 import s2_rules as rules  # noqa: E402
 
-OUT_DIR = ROOT / "s2-feasibility" / "outputs"
+OUT_DIR = HERE / "outputs"
 
 
 def env_values():

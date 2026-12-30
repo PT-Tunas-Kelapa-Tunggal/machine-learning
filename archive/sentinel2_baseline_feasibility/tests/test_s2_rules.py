@@ -11,7 +11,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "weather"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "weather"))
 import krops_rules as weather_rules  # noqa: E402
 import l2_scan_rain as l2  # noqa: E402
 import s2_rules as rules  # noqa: E402
