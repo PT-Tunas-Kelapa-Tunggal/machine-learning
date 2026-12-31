@@ -24,7 +24,7 @@ from krops_vari.main import check_engine, main, parse_args
 from krops_vari.v2_engine import run_v2_scan
 
 REPO = Path(__file__).resolve().parents[2]
-SAMPLE_IMAGE = REPO / "segmentation" / "iteration2" / "webodm_new_2nd_flight.jpeg"
+SAMPLE_IMAGE = REPO / "Notebook" / "sample_images" / "webodm_new_2nd_flight.jpeg"
 SAMPLE_SUBMISSION_FILE = REPO / "integration" / "v2" / "fertlizer_calculations" / "user_submission_request.json"
 
 

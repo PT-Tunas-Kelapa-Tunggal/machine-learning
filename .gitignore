@@ -18,12 +18,12 @@ weather/plots.json
 weather/data/job/
 
 # VARI confidence notebook: generated images, JSON and CSV
-vari-confidence/outputs/
+weather/notebooks/vari_confidence_prototype/outputs/
 
-# Sentinel-2 feasibility: private plot boundaries, cached STAC responses and windows, generated outputs
-s2-feasibility/data/private/
-s2-feasibility/data/cache/
-s2-feasibility/outputs/
+# Sentinel-2 feasibility (archived): private plot boundaries, cached STAC responses and windows, generated outputs
+archive/sentinel2_baseline_feasibility/data/private/
+archive/sentinel2_baseline_feasibility/data/cache/
+archive/sentinel2_baseline_feasibility/outputs/
 # Integration notebook: generated images, crops, CSV and JSON
 integration/oil_palm_*
 
@@ -34,6 +34,9 @@ build/
 # krops_vari: weather cache (climate per NASA POWER cell) and API uploads/results
 integration/data/
 
-# notebook
-segmentation/iteration2/outputs/
-segmentation/iteration2/outputs_notebook/
+# Notebook outputs
+Notebook/outputs/
+Notebook/outputs_notebook/
+
+# Xcode local user state
+apps/ios-yolo-demo/**/xcuserdata/

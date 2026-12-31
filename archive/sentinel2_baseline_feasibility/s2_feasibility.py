@@ -33,7 +33,7 @@ import s2_report as report
 import s2_rules as rules
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent
+ROOT = HERE.parents[1]
 PLOTS_PATH = HERE / "data" / "private" / "plots.geojson"
 OUT_DIR = HERE / "outputs"
 for env in (HERE / ".env", ROOT / "weather" / ".env"):

@@ -62,7 +62,7 @@ jobs:
           python3 Scripts/prepare-vari-engine.py \
             --runtime .build/prefix \
             --package-src integration/krops_vari \
-            --model-path segmentation/iteration2/krops_model_v0.2_yolo26l.mlpackage \
+            --model-path Notebook/krops_model_v0.2_yolo26l.mlpackage \
             --weather-src weather \
             --timing-src integration/v2/fertilization_timing \
             --version "${{ steps.vars.outputs.TAG }}" \

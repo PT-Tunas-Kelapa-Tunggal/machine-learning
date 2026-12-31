@@ -18,7 +18,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-WEATHER_DIR = Path(__file__).resolve().parents[1] / "weather"
+WEATHER_DIR = Path(__file__).resolve().parents[2] / "weather"
 sys.path.insert(0, str(WEATHER_DIR))
 import krops_rules as wrules  # noqa: E402
 import nasa_power_job as job  # noqa: E402
